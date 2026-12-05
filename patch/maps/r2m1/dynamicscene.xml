@@ -173,8 +173,8 @@
 		Name="ParisLocation"
 		Belong="1100"
 		Prototype="genericLocation"
-		Pos="2173.553 233.193 5802.944"
-		Radius="50.000" />
+		Pos="2190.471 233.137 5820.255"
+		Radius="127.000" />
 
 	<Object
 		Name="TheSel"
@@ -4403,7 +4403,7 @@
 		Name="SecretPlace16_loc"
 		Belong="1001"
 		Prototype="genericLocation"
-		Pos="1299.769 233.000 5000.968"
+		Pos="1269.769 233.000 5020.968"
 		Radius="10.000" />
 
 	<Object
