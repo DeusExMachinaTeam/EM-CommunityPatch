@@ -190,6 +190,7 @@
 		Belong="1022"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m1_RobotTeam"
+		CurrentDropOutTimeOut="180.000"
 		DropOutTimeOut="180.000"
 		InfectionLair="r3m1_RobotTeam"
 		HadPlayerInside="0">
@@ -279,7 +280,8 @@
 		Belong="1063"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m1_RaboynikTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m1_RaboynikTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -404,7 +406,8 @@
 		Belong="1019"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m1_DruidTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m1_DruidTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -489,7 +492,8 @@
 		Belong="1020"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m1_MechDruidTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m1_MechDruidTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -1965,7 +1969,8 @@
 		Belong="1019"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m1_DruidTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m1_DruidTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2082,7 +2087,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2239,7 +2245,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2328,7 +2335,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2457,7 +2465,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>

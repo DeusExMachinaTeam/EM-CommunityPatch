@@ -2298,7 +2298,8 @@
 		Belong="1023"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_GadadTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_GadadTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2527,7 +2528,8 @@
 		Belong="1023"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_GadadTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_GadadTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2728,7 +2730,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -3021,7 +3024,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -3322,7 +3326,8 @@
 		Belong="1025"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -3583,7 +3588,8 @@
 		Belong="1025"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -3748,7 +3754,8 @@
 		Belong="1060"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -3985,7 +3992,8 @@
 		Belong="1025"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KefTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KefTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -4174,7 +4182,8 @@
 		Belong="1023"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_GadadTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_GadadTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -4323,7 +4332,8 @@
 		Belong="1060"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
 		<Polygon>
