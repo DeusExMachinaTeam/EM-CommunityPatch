@@ -108,8 +108,8 @@
 			textColor="ffffffff"
 			image="data\if\ico\TalkWithNpcDlg\Dialog_Bar.dds"
 			ModelRotation="0.0000 0.0000 0.0000 1.0000"
-			ModelTranslation="0.000 -0.400 1.500"
-			ModelScale="0.95 0.95 0.95">
+			ModelTranslation="0.000 -0.200 0.000"
+			ModelScale="1.3 1.3 1.3">
 			<Animations/>
 		</Node>
 

@@ -1458,7 +1458,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -1539,7 +1540,8 @@
 		Belong="1010"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="1">
 		<Object
@@ -1708,7 +1710,8 @@
 		Belong="1010"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -1853,7 +1856,8 @@
 		Belong="1014"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -1958,7 +1962,8 @@
 		Belong="1012"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2215,7 +2220,8 @@
 		Belong="1011"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2292,7 +2298,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2369,7 +2376,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2478,7 +2486,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -2707,7 +2716,8 @@
 		Belong="1011"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
 		<Polygon>

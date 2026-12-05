@@ -52133,7 +52133,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52250,7 +52251,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52379,7 +52381,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52440,7 +52443,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52529,7 +52533,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52594,7 +52599,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52671,7 +52677,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52756,7 +52763,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52933,7 +52941,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53018,7 +53027,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53131,7 +53141,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53184,7 +53195,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53285,7 +53297,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53366,7 +53379,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53463,7 +53477,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53568,7 +53583,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53721,7 +53737,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53814,7 +53831,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53987,7 +54005,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54096,7 +54115,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54213,7 +54233,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54354,7 +54375,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54439,7 +54461,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54556,7 +54579,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54717,7 +54741,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54778,7 +54803,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54891,7 +54917,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -55032,7 +55059,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -55117,7 +55145,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -55226,7 +55255,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -55283,7 +55313,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -55372,7 +55403,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m2BanditsGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r1m2BanditsGang"
 		HadPlayerInside="0">
 		<Polygon>

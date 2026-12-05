@@ -381,7 +381,8 @@
 		Belong="1021"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m2_OracleDefendersTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m2_OracleDefendersTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -462,7 +463,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -603,7 +605,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -684,7 +687,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -817,7 +821,8 @@
 		Belong="1022"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m2_RobotsTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m2_RobotsTeam"
 		HadPlayerInside="0">
 		<Polygon>
@@ -890,7 +895,8 @@
 		Belong="1022"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m2_RobotsTeam"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="r3m2_RobotsTeam"
 		HadPlayerInside="0">
 		<Polygon>

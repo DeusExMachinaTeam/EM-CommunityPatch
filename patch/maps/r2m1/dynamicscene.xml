@@ -48819,7 +48819,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -48876,7 +48877,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -48969,7 +48971,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49030,7 +49033,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49087,7 +49091,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49152,7 +49157,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49237,7 +49243,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49306,7 +49313,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49383,7 +49391,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49448,7 +49457,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49525,7 +49535,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49582,7 +49593,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49659,7 +49671,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49768,7 +49781,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49877,7 +49891,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -49930,7 +49945,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50015,7 +50031,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50112,7 +50129,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50173,7 +50191,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50254,7 +50273,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50343,7 +50363,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50448,7 +50469,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50577,7 +50599,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50662,7 +50685,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50735,7 +50759,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50796,7 +50821,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50873,7 +50899,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -50942,7 +50969,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51019,7 +51047,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51072,7 +51101,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51161,7 +51191,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51222,7 +51253,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51295,7 +51327,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51360,7 +51393,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51485,7 +51519,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51574,7 +51609,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51711,7 +51747,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51804,7 +51841,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -51969,7 +52007,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52062,7 +52101,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52147,7 +52187,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52284,7 +52325,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52349,7 +52391,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52434,7 +52477,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52551,7 +52595,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52632,7 +52677,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52733,7 +52779,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -52854,7 +52901,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53007,7 +53055,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53072,7 +53121,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53157,7 +53207,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53266,7 +53317,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53347,7 +53399,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53468,7 +53521,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53529,7 +53583,8 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="SNGGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="SNGGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53602,7 +53657,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53683,7 +53739,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53816,7 +53873,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53881,7 +53939,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -53954,7 +54013,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54039,7 +54099,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54116,7 +54177,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54189,7 +54251,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54274,7 +54337,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>
@@ -54339,7 +54403,8 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="ARGang"
-		DropOutTimeOut="20.000"
+		CurrentDropOutTimeOut="40.000"
+		DropOutTimeOut="40.000"
 		InfectionLair="ARGang"
 		HadPlayerInside="0">
 		<Polygon>

@@ -110,7 +110,7 @@
 			textColor="ffffffff"
 			image=""
 			ModelRotation="0.0000 0.0000 0.0000 1.0000"
-			ModelTranslation="0.000 -0.700 1.600"
+			ModelTranslation="0.000 -0.350 0.000"
 			ModelScale="1.600 1.600 1.600"/>
 
 		<Node
