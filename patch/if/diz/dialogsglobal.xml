@@ -6451,7 +6451,7 @@
 		name="MainSigner_hellodlg0"
 		text="Люди в соседней деревне напуганы, а сейчас самое время собирать урожай. Если они покинут поля, то мы рискуем остаться без запасов пищи на зиму! Узнай, что там случилось."
 		role="NPC"
-		scriptCondition="(GetCurNpc():GetSpokenCount() == 0)   and  not(IsQuestTaken('Signs_Quest'))   and  not(IsQuestComplete('Signs_Quest'))   and  not(IsQuestFailed('Signs_Quest'))"
+		scriptCondition="(GetCurNpc():GetSpokenCount() == 0)   and  not(IsQuestTaken('Signs_Quest'))   and  not(IsQuestComplete('Signs_Quest'))   and  not(IsQuestFailed('Signs_Quest')) and getObj('Signer'):GetSpokenCount() == 0"
 		nextReplies="MainSigner_hellodlg0_P1_1 MainSigner_hellodlg0_P1_2" />
 
 	<Reply
