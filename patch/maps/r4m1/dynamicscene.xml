@@ -2298,7 +2298,6 @@
 		Belong="1023"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_GadadTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_GadadTeam"
 		HadPlayerInside="0">
@@ -2528,7 +2527,6 @@
 		Belong="1023"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_GadadTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_GadadTeam"
 		HadPlayerInside="0">
@@ -2730,7 +2728,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
@@ -3024,7 +3021,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
@@ -3326,7 +3322,6 @@
 		Belong="1025"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
@@ -3588,7 +3583,6 @@
 		Belong="1025"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
@@ -3754,7 +3748,6 @@
 		Belong="1060"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">
@@ -3992,7 +3985,6 @@
 		Belong="1025"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KefTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KefTeam"
 		HadPlayerInside="0">
@@ -4182,7 +4174,6 @@
 		Belong="1023"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_GadadTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_GadadTeam"
 		HadPlayerInside="0">
@@ -4332,7 +4323,6 @@
 		Belong="1060"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4m1_KazifTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4m1_KazifTeam"
 		HadPlayerInside="0">

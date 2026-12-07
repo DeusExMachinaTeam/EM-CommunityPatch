@@ -1458,7 +1458,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
@@ -1540,7 +1539,6 @@
 		Belong="1010"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="1">
@@ -1710,7 +1708,6 @@
 		Belong="1010"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
@@ -1856,7 +1853,6 @@
 		Belong="1014"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
@@ -1962,7 +1958,6 @@
 		Belong="1012"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
@@ -2220,7 +2215,6 @@
 		Belong="1011"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
@@ -2298,7 +2292,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
@@ -2376,7 +2369,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
@@ -2486,7 +2478,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_TraidersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_TraidersTeam"
 		HadPlayerInside="0">
@@ -2716,7 +2707,6 @@
 		Belong="1011"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r1m4_FishersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r1m4_FishersTeam"
 		HadPlayerInside="0">
