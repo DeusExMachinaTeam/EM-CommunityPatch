@@ -1,3 +1,8 @@
+
+--- 261208a ---
+TBD, ComRem is in OBT now! This list is going to be finalized on the full release.
+
+
 --- 250112a ---
 * Fix name case for some region1 trees that were not all lowercase, breaking installation on Linux
 

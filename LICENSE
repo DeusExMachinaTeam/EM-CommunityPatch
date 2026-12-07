@@ -1,5 +1,5 @@
 Community Patch / Community Remaster source files:
-DEM Non-commercial License.
+DEM Non-commercial Share-Alike License.
 
 Copyright (c) 2021 DeusExMachinaTeam
 
@@ -9,6 +9,26 @@ in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
+
+- Attribution - You must give appropriate credit, provide a link to the license,
+and indicate if changes were made. 
+You may do so in any reasonable manner, but not in any way that suggests the 
+licensor endorses you or your use.
+- NonCommercial - You may not use the material for commercial purposes.
+- ShareAlike - If you remix, transform, or build upon the material, you must
+distribute your contributions under the same or equivalent license as the original.
+Mods that build upon this project can license their own content as they see fit.
+- Legal - Files of the mod should not be used in any project the circumvent 
+requirement of having the original game files to play the game. Mod is intended 
+to be played after installation on top of the legally owned copy of game and 
+only that.
+
+This license makes no claim of owning the intellectual property of the original 
+game and fully acknowledges rights of the developers and publishers. This license
+exists to make it clear that original content created by DeusExMachinaTeam members
+is controlled by the team itself and that we discourage any commercial usage or
+usage that may create technical opportunity to play the mod without owning files
+of the original game.
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
@@ -24,19 +44,9 @@ SOFTWARE.
 DEM Community Mod Manager source and binary(commod.exe):
 DEM Non-commercial License
 
-Copyright (c) 2023 Aleksandr Parfenenkov
+Copyright (c) 2026 Aleksandr Parfenenkov
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without limitation the rights to use, copy, modify, merge,
-publish, distribute copies of the Software, and to permit persons to whom 
-the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software. You must give appropriate credit,
-provide a link to the license, and indicate if changes were made. You may do so
-in any reasonable manner, but not in any way that suggests the licensor endorses
-you or your use.
+All rights reserved.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
