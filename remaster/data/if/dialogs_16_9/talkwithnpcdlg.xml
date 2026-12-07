@@ -108,9 +108,16 @@
 			textColor="ffffffff"
 			image="data\if\ico\TalkWithNpcDlg\Dialog_Bar.dds"
 			ModelRotation="0.0000 0.0000 0.0000 1.0000"
-			ModelTranslation="0.000 -0.200 0.000"
-			ModelScale="1.3 1.3 1.3">
-			<Animations/>
+			ModelTranslation="0.000 -0.100 0.000"
+			ModelScale="1.3 1.3 1.3"
+			env="0.3 0.3 0.35"
+			autofit="0"
+			fov="20.0">
+	    	<Camera position="0 0.445 2.05" rotation="0 1 0 0"/>
+  			<Light kind="POINT" position="1.005 0.9742 0.9965" rotation="-0.2259 0.4176 0 0.8801" distance="10" color="1 0.9103 0.7726" power="1"/>
+  			<Light kind="POINT" position="-0.795 0.9742 0.9965" rotation="-0.2748 -0.404 0 0.8725" distance="10" color="0.4055 0.4541 1" power="0.12"/>
+  			<Light kind="POINT" position="-0.6199 0.6572 -0.5575" rotation="-0.51 0.7786 0 0.3656" distance="10" color="1 0.3615 0.1146" power="1.0"/>
+  			<Light kind="SUN" position="0 4.2841 0.6" rotation="-0.7071 0 0 0.7071" distance="10" color="1 1 1" power="0.01"/>
 		</Node>
 
 		<Node
