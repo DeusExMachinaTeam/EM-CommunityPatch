@@ -889,7 +889,6 @@
 		Belong="1062"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
@@ -999,7 +998,6 @@
 		Belong="1062"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
@@ -1209,7 +1207,6 @@
 		Belong="1062"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
@@ -1391,7 +1388,6 @@
 		Belong="1062"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">
@@ -1553,7 +1549,6 @@
 		Belong="1062"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r4_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r4_BanditesTeam"
 		HadPlayerInside="0">

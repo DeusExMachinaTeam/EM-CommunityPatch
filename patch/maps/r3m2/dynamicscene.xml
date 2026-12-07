@@ -381,7 +381,6 @@
 		Belong="1021"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m2_OracleDefendersTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r3m2_OracleDefendersTeam"
 		HadPlayerInside="0">
@@ -463,7 +462,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
@@ -605,7 +603,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
@@ -687,7 +684,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3_BanditesTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r3_BanditesTeam"
 		HadPlayerInside="0">
@@ -821,7 +817,6 @@
 		Belong="1022"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m2_RobotsTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r3m2_RobotsTeam"
 		HadPlayerInside="0">
@@ -895,7 +890,6 @@
 		Belong="1022"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="r3m2_RobotsTeam"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="r3m2_RobotsTeam"
 		HadPlayerInside="0">

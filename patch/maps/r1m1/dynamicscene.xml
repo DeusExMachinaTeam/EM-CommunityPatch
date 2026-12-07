@@ -1192,7 +1192,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -36193,7 +36192,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -36375,7 +36373,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -36552,8 +36549,7 @@
 		Name="InfectionZone4"
 		Belong="1002"
 		Prototype="InfectionZone"
-		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
+		InfectionTeamPrototypeName="FelixsGang"		
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -36687,7 +36683,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -36821,7 +36816,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -36919,7 +36913,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -37037,7 +37030,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -37135,7 +37127,6 @@
 		Belong="1002"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -37205,7 +37196,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
@@ -37327,7 +37317,6 @@
 		Belong="1005"
 		Prototype="InfectionZone"
 		InfectionTeamPrototypeName="FelixsGang"
-		CurrentDropOutTimeOut="40.000"
 		DropOutTimeOut="40.000"
 		InfectionLair="FelixsGang"
 		HadPlayerInside="0">
