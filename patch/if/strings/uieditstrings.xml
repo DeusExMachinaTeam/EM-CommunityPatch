@@ -527,4 +527,45 @@
 	<string
 		id="AutoSave"
 		value="Автосохранение" />
+
+	<string
+		id="GlobalIllumination"
+		value="Глобальное освещение" />
+
+	<string
+		id="DynamicGrass"
+		value="Динамическая трава" />
+
+	<string
+		id="VerticalSync"
+		value="Вертикальная синхронизация" />
+
+	<string
+		id="ScreenMode"
+		value="Режим экрана" />
+
+	<string
+		id="ScreenModeWindowed"
+		value="В окне" />
+
+	<string
+		id="ScreenModeFullScreen"
+		value="Полноэкранное окно" />
+
+	<string
+		id="ScreenReflections"
+		value="Экранные отражения" />
+
+	<string
+		id="HalfResolution"
+		value="Половинное разрешение" />
+
+	<string
+		id="FullResolution"
+		value="Полное разрешение" />
+
+	<string
+		id="Enabled"
+		value="Включено" />
+
 </resource>

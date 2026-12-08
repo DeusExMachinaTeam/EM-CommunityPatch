@@ -527,4 +527,45 @@
 	<string
 		id="AutoSave"
 		value="Autosave" />
+
+	<string
+		id="GlobalIllumination"
+		value="Gloval Illumination" />
+
+	<string
+		id="DynamicGrass"
+		value="Dynamic Grass" />
+
+	<string
+		id="VerticalSync"
+		value="VSync" />
+
+	<string
+		id="ScreenMode"
+		value="Screen Mode" />
+
+	<string
+		id="ScreenModeWindowed"
+		value="Windowed" />
+
+	<string
+		id="ScreenModeFullScreen"
+		value="Fullscreen Window" />
+
+	<string
+		id="ScreenReflections"
+		value="Screen Space Reflections" />
+
+	<string
+		id="HalfResolution"
+		value="Half Resolution" />
+
+	<string
+		id="FullResolution"
+		value="Full Resolution" />
+
+	<string
+		id="Enabled"
+		value="Enabled" />
+
 </resource>
