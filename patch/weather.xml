@@ -2052,8 +2052,8 @@
 		class="WeatherClear"
 		name="r3m2"
 		skyDomeFactor="2.000"
-		waterSpeed="0.200"
-		waterWaveHBig="2.000"
+		waterSpeed="0.150"
+		waterWaveHBig="1.000"
 		waterWaveHSmall="1.000"
 		waterWaveSizeBig="0.290"
 		waterWaveSizeSmall="5.000"
@@ -2086,7 +2086,7 @@
 
 		<Sun
 			sunriseColor="128.000 128.000 128.000"
-			dayColor="255.000 255.000 255.000"
+			dayColor="128.000 128.000 128.000"
 			sunsetColor="128.000 128.000 128.000"
 			nightColor="64.000 64.000 64.000" />
 
@@ -2098,7 +2098,7 @@
 
 		<Specular
 			sunriseColor="128.000 128.000 128.000"
-			dayColor="255.000 255.000 255.000"
+			dayColor="128.000 128.000 128.000"
 			sunsetColor="128.000 128.000 128.000"
 			nightColor="64.000 64.000 64.000" />
 
@@ -2601,6 +2601,7 @@
 			dayColor="255.000 255.000 255.000"
 			sunsetColor="255.000 255.000 255.000"
 			nightColor="180.000 180.000 205.000" />
+
 		<Sky
 			sunriseColor="124.950 91.800 56.100"
 			dayColor="124.950 109.650 84.150"
