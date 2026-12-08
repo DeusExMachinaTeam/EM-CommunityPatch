@@ -1529,12 +1529,12 @@
 		class="WeatherClear"
 		name="r1m3_clear01"
 		skyDomeFactor="0.440"
-		waterSpeed="0.130"
-		waterWaveHBig="0.690"
-		waterWaveHSmall="0.660"
-		waterWaveSizeBig="0.390"
+		waterSpeed="0.330"
+		waterWaveHBig="0.750"
+		waterWaveHSmall="0.860"
+		waterWaveSizeBig="0.490"
 		waterWaveSizeSmall="1.400"
-		waterCourseAngle="1.400"
+		waterCourseAngle="0.100"
 		waterSpecularM="12.000"
 		waterSpecularS="0.002">
 		<Terrain
@@ -1580,7 +1580,7 @@
 			nightColor="163.200 178.500 208.000" />
 
 		<Specular
-			sunriseColor="255.000 249.900 255.000"
+			sunriseColor="180.000 170.000 180.000"
 			dayColor="255.000 255.000 255.000"
 			sunsetColor="128.000 128.000 183.600"
 			nightColor="64.000 64.000 64.000" />
@@ -2577,12 +2577,12 @@
 		class="WeatherThunderstorm"
 		name="r2m1_rain"
 		skyDomeFactor="0.340"
-		waterSpeed="0.560"
-		waterWaveHBig="1.160"
-		waterWaveHSmall="1.000"
-		waterWaveSizeBig="0.420"
-		waterWaveSizeSmall="2.550"
-		waterCourseAngle="0.520"
+		waterSpeed="0.420"
+		waterWaveHBig="1.050"
+		waterWaveHSmall="0.850"
+		waterWaveSizeBig="0.800"
+		waterWaveSizeSmall="2.000"
+		waterCourseAngle="0.020"
 		waterSpecularM="14.000"
 		waterSpecularS="0.002"
 		reduceDistFactor="0.346"
@@ -2679,11 +2679,11 @@
 		class="WeatherThunderstorm"
 		name="r1m3_rain"
 		skyDomeFactor="0.400"
-		waterSpeed="0.520"
-		waterWaveHBig="1.450"
-		waterWaveHSmall="1.030"
-		waterWaveSizeBig="0.500"
-		waterWaveSizeSmall="1.000"
+		waterSpeed="0.450"
+		waterWaveHBig="1.050"
+		waterWaveHSmall="0.850"
+		waterWaveSizeBig="0.800"
+		waterWaveSizeSmall="2.000"
 		waterCourseAngle="0.000"
 		waterSpecularM="200.000"
 		waterSpecularS="0.005"
@@ -2871,11 +2871,11 @@
 		class="WeatherThunderstorm"
 		name="r1m2_rain"
 		skyDomeFactor="0.520"
-		waterSpeed="0.650"
+		waterSpeed="0.400"
 		waterWaveHBig="0.970"
 		waterWaveHSmall="2.000"
-		waterWaveSizeBig="0.500"
-		waterWaveSizeSmall="3.000"
+		waterWaveSizeBig="0.800"
+		waterWaveSizeSmall="2.000"
 		waterCourseAngle="1.040"
 		waterSpecularM="1.000"
 		waterSpecularS="0.001"
@@ -2917,7 +2917,7 @@
 		<Sun
 			sunriseColor="128.000 128.000 128.000"
 			dayColor="255.000 255.000 255.000"
-			sunsetColor="128.000 128.000 128.000"
+			sunsetColor="180.000 128.000 128.000"
 			nightColor="64.000 64.000 64.000" />
 
 		<Plant
@@ -2928,8 +2928,8 @@
 
 		<Specular
 			sunriseColor="128.000 128.000 128.000"
-			dayColor="255.000 255.000 255.000"
-			sunsetColor="128.000 128.000 128.000"
+			dayColor="160.000 160.000 160.000"
+			sunsetColor="160.000 160.000 160.000"
 			nightColor="64.000 64.000 64.000" />
 
 		<PostEffect
