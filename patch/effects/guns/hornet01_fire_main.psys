@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+<PSEditor>
+	<PS
+		Name="w_geiser_main1"
+		Class="StripAll">
+		<Emitter
+			ParticleAgeMin="0.200"
+			ParticleAgeMax="0.100"
+			MaxParticles="200"
+			EmitAtPeriod="4.000"
+			Phase="0.000"
+			EmitLength="0.100"
+			RepeatPeriod="1.000"
+			ResetTime="0.100"
+			LocalStop="0"
+			StopTime="0.000"
+			PhaseMax="0.000" />
+
+		<Force
+			Min="50.000 50.000 50.000"
+			Max="0.000 0.000 0.000"
+			Type="box"
+			PosMin="0.000 0.000 0.000"
+			PosMax="0.000 0.000 0.000" />
+
+		<Mesh
+			Enable="1"
+			Points="1"
+			Radius="0.000"
+			Point1="0.000 0.000 0.000"
+			Point2="0.000 0.000 0.000"
+			Forv="0"
+			Back="0" />
+
+		<Keys>
+			<Color
+				k:0="-771790844"
+				k:1="-1"
+				k:2="-1"
+				k:3="-1"
+				k:4="-1"
+				k:5="-73625"
+				k:6="-1"
+				k:7="-1"
+				k:8="-1"
+				k:9="-1"
+				k:10="-1"
+				k:11="-1"
+				k:12="-1"
+				k:13="-1"
+				k:14="-1"
+				k:15="-1"
+				k:16="-1"
+				k:17="-1"
+				k:18="-1"
+				k:19="-117440512" />
+
+			<Size
+				k:0="0.000"
+				k:1="0.248"
+				k:2="0.446"
+				k:3="0.495"
+				k:4="0.693"
+				k:5="0.495"
+				k:6="0.545"
+				k:7="0.545"
+				k:8="0.396"
+				k:9="0.446"
+				k:10="0.446"
+				k:11="0.396"
+				k:12="0.248"
+				k:13="1.139"
+				k:14="0.347"
+				k:15="0.347"
+				k:16="0.297"
+				k:17="0.198"
+				k:18="0.297"
+				k:19="0.644" />
+</Keys>
+
+		<Render
+			ShaderType="1"
+			TrailLen="10"
+			ScaleParts="0.300"
+			BlendMode="0"
+			UpdateXForm="1"
+			SpriteAngle="0.000"
+			Orient="0"
+			Texture="data\fx\flash\flash10.bmp"
+			Weather="0"
+			TexTiling="0.000" />
+
+		<Attr
+			Name="SA_1"
+			Class="Space">
+			<Emitter
+				SystemMode="cart"
+				FuncMode="rnd"
+				WorkMode="vel"
+				PeriodX="2.000"
+				PeriodY="2.000"
+				PeriodZ="2.000"
+				Phase="0.000"
+				EmitLength="1.000"
+				RepeatPeriod="1.000"
+				TimeMode="global"
+				EmitterOn="0" />
+
+			<Force
+				Min="0.000 100.000 0.000"
+				Max="0.000 100.000 0.000" />
+</Attr>
+
+		<Attr
+			Name="SA_2"
+			Class="Space">
+			<Emitter
+				SystemMode="cart"
+				FuncMode="rnd"
+				WorkMode="accel"
+				PeriodX="2.000"
+				PeriodY="2.000"
+				PeriodZ="2.000"
+				Phase="0.000"
+				EmitLength="1.000"
+				RepeatPeriod="1.000"
+				TimeMode="global"
+				EmitterOn="0" />
+
+			<Force
+				Min="0.000 0.000 0.000"
+				Max="0.000 0.000 0.000" />
+</Attr>
+
+<Attr
+    Name="light"
+    Class="PointLight">
+    <Emitter
+        Phase="0"
+        EmitLength="1"
+        RepeatPeriod="1"/>
+    <Light
+        Radius="5.5"
+        Scale="1"
+        Color="184 120 45"/>
+    <Keys>
+        <Brightness
+            k:0="0"
+            k:1="0.01"
+            k:19="0"/>
+        <Radius
+            k:0="0.1"
+            k:1="1"
+            k:19="0.1"/>
+    </Keys>
+</Attr>
+</PS>
+</PSEditor>
