@@ -877,7 +877,7 @@ $Id: Vehicles.xml,v 1.123 2005/11/28 07:43:58 anton Exp $
 			<PartDescription id = "CABIN" partResourceType = "TANK_CABIN" lpName = "LP_GIANT01" />	
 			<PartDescription id = "TANK_GUN" partResourceType = "TANK_GUN" lpName = "LP_GIANT01" />
 			<PartDescription id = "CHASSIS_SMALL_GUN" partResourceType = "SMALL_GUN" lpName = "LP_SML01" />
-			<PartDescription id = "BASKET" partResourceType="FAKE_BASKET" lpName = "LP_CAB01" />
+			<PartDescription id = "BASKET" partResourceType="FAKE_BASKET" />
 		</MainPartDescription>
 
 		<Parts>
