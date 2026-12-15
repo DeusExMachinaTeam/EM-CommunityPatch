@@ -243,7 +243,7 @@
 		<Item 	
 			id="sml1Cab01" 
 			file="data\models\AnimModels.xml"    
-			params = "skins: 0 1 2 3 5 8 9 10 11 12 15 16;" />
+			params = "skins: 1 2 3 5 8 9 10 11 12 15 16;" />
 
 		<Item 
 			id="sml1Susp01" 
@@ -268,12 +268,12 @@
 		<Item 
 			id="sml2Cab01" 
 			file="data\models\AnimModels.xml"    
-			params = "skins: 0 1 2 3 5 8 9 10 11 12 15 16;" />
+			params = "skins: 1 2 3 5 8 9 10 11 12 15 16;" />
 
 		<Item 
 			id="sml2Cab01_formula" 
 			file="data\models\AnimModels.xml"   
-			params = "skins: 0 1 2 3 5 8 9 10 11 12 15 16;" />
+			params = "skins: 1 2 3 5 8 9 10 11 12 15 16;" />
 
 		<Item 
 			id="sml2Susp01" 
@@ -298,7 +298,7 @@
 		<Item 
 			id="sml3Cab01" 
 			file="data\models\AnimModels.xml"    
-			params = "skins: 0 1 2 3 5 8 9 10 11 12 15 16;" />
+			params = "skins: 1 2 3 5 8 9 10 11 12 15 16;" />
 
 		<Item 
 			id="sml3Susp01" 
@@ -497,7 +497,7 @@
 		<Item 
 			id="bugCab03" 
 			file="data\models\AnimModels.xml"    
-			params = "skins: 1 2 3 5 8 9 10 11 12 15 168;" />
+			params = "skins: 1 2 3 5 8 9 10 11 12 15 16;" />
 
 		<Item 
 			id="bugCargo01" 
