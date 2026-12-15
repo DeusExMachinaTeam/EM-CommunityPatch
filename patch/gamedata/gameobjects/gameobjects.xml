@@ -206,24 +206,28 @@ $Id: GameObjects.xml,v 1.60 2005/10/14 06:13:36 anton Exp $
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "sack_dot1"
+			Mass		= "70"
 			ModelFile	= "sack_dot1"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "sack_dot2"
+			Mass		= "120"
 			ModelFile	= "sack_dot2"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "brick_dot1"
+			Mass		= "200"
 			ModelFile	= "brick_dot1"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "brick_dot2"
+			Mass		= "160"
 			ModelFile	= "brick_dot2"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
@@ -231,18 +235,21 @@ $Id: GameObjects.xml,v 1.60 2005/10/14 06:13:36 anton Exp $
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "heavy_dot1"
+			Mass		= "380"
 			ModelFile	= "heavy_dot1"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "heavy_dot2"
+			Mass		= "420"
 			ModelFile	= "heavy_dot2"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "heavy_dot3"
+			Mass		= "350"
 			ModelFile	= "heavy_dot3"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 
@@ -250,6 +257,7 @@ $Id: GameObjects.xml,v 1.60 2005/10/14 06:13:36 anton Exp $
 		<Prototype
 			Class		= "VehiclePart"
 			Name		= "heavy_dot4"
+			Mass		= "300"
 			ModelFile	= "heavy_dot4"
 			ResourceType	= "STATIC_AUTO_GUN_DOT" />
 	</Folder>
