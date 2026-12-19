@@ -25,6 +25,8 @@
 	<trigger Name="trFirstRolik" active="1">
 		<event timeout="0" eventid="GE_TIME_PERIOD" />
 		<script>
+			SetWeather(0)
+
 			g_ObjCont:SetGameTime( 10, 0, 10, 9, 2234 )
 
 			SetRadarUpgrade(1)
@@ -56,8 +58,6 @@
 		<event eventid="GE_END_CINEMATIC" ObjName="Player1" />
 		<event eventid="GE_SKIP_CINEMATIC" ObjName="Player1" />
 		<script>
-			SetWeather(0)
-
 			GameFiltersUse()
 			PlayCustomMusic("QuietDialogue01")
 
