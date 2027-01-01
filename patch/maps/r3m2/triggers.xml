@@ -128,7 +128,7 @@
 	</trigger>
 
 	<trigger	Name="trWentToFactory"	active="0">
-		<event	eventid="GE_OBJECT_ENTERS_LOCATION"	ObjName="Factory_loc" />
+		<event	eventid="GE_OBJECT_ENTERS_LOCATION"	ObjName="FactoryTerritory_loc" />
 		<script>
 --			println("run trWentToFactory")
 			CompleteQuest("r3m2_TwoMagicThing_Factory")
